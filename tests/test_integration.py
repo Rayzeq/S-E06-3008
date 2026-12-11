@@ -129,7 +129,6 @@ def test_api_success(client):
 
     response = client.get("/triangulation/1234")
     assert response.status_code == 200
-    print(response.data.removeprefix(mock_points))
     assert (
         response.data
         == mock_points
